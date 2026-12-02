@@ -1,7 +1,7 @@
 {
   "_meta": {
     "purpose": "Aggregated news_items (link + snippet only). moderation=pending until a human approves; auto anchors must be confirmed. See news-timeline-schema.md.",
-    "generated_at": "2026-12-01T18:12:33+00:00",
+    "generated_at": "2026-12-02T00:23:05+00:00",
     "count": 3000,
     "retention": "rolling 90d, max 3000 items",
     "safety": "Link-don't-republish; always attributed; lean is third-party aggregation (lean_source); nothing shown until moderation=approved."
@@ -71984,18 +71984,18 @@
       "moderation": "pending"
     },
     {
-      "id": "ni_abp_bengali_bn_they_had_to_pay_rs_36000_as_fine_1199681",
-      "headline": "Viral News: আত্মীয়দের সি অফ করতে ট্রেনে উঠেছিলেন, পরিবারকে ৩৬০০০ টাকা জরিমানা করল রেল",
-      "outlet": "ABP Ananda (Bengali)",
-      "outlet_lean": "unknown",
-      "lean_source": "No citable bias assessment for the regional edition; left unknown. Bengali-language — critical for West Bengal districts (Birbhum, Kolkata) blindspot detection.",
-      "outlet_type": "regional_daily",
-      "language": "bn",
-      "url": "https://bengali.abplive.com/offbeat/12-people-boarded-vande-bharat-express-to-see-off-relatives-they-had-to-pay-rs-36000-as-fine-1199681",
-      "snippet": "আত্মীয়দের সি অফ করতে ট্রেনে উঠেছিলেন, পরিবারকে ৩৬০০০ টাকা জরিমানা করল রেল",
-      "published_at": "Wed, 18 Nov 2026 16:04:13 +0530",
-      "ingested_at": "2026-11-24T00:17:47+00:00",
-      "ingest_source": "rss:abp_bengali_bn",
+      "id": "ni_news18_india_itting_2_december_liveblog_10448958_html",
+      "headline": "Parliament Delimitation Bill Live: Historic Delimitation Bills Pass Lok Sabha With 2/3rd Majority",
+      "outlet": "News18",
+      "outlet_lean": "centre-right",
+      "lean_source": "Third-party media-bias aggregations broadly place Network18/News18 centre-right; recorded as aggregation, not our judgement.",
+      "outlet_type": "tv",
+      "language": "en",
+      "url": "https://www.news18.com/india/delimitation-bill-rajya-sabha-live-updates-constitution-132nd-amendment-bill-parliament-special-sitting-2-december-liveblog-10448958.html",
+      "snippet": "Parliament Delimitation Bill Live: PM Modi said the legislation fulfilled aspirations that had remained pending for 30-40 years and thanked MPs across party lines.",
+      "published_at": "Wed, 2 Dec 2026 05:47:45 +0530",
+      "ingested_at": "2026-12-02T00:23:05+00:00",
+      "ingest_source": "rss:news18_india",
       "geo": {
         "state": null,
         "district": null
