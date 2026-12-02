@@ -1,7 +1,7 @@
 {
   "_meta": {
     "purpose": "Aggregated news_items (link + snippet only). moderation=pending until a human approves; auto anchors must be confirmed. See news-timeline-schema.md.",
-    "generated_at": "2026-12-02T12:14:09+00:00",
+    "generated_at": "2026-12-02T18:12:05+00:00",
     "count": 3000,
     "retention": "rolling 90d, max 3000 items",
     "safety": "Link-don't-republish; always attributed; lean is third-party aggregation (lean_source); nothing shown until moderation=approved."
@@ -71984,18 +71984,18 @@
       "moderation": "pending"
     },
     {
-      "id": "ni_abp_marathi_mr_ons_series_of_blows_sharad_pawar_1446923",
-      "headline": "मोठी बातमी : रोहित पवारांपाठोपाठ आणखी एक राजीनामा, आता माजी आमदाराने पदं सोडली, पवारांना धक्क्यावर धक्के!",
-      "outlet": "ABP Majha (Marathi)",
-      "outlet_lean": "unknown",
-      "lean_source": "No citable bias assessment for the regional edition; left unknown. Marathi-language — for Maharashtra districts.",
-      "outlet_type": "regional_daily",
-      "language": "mr",
-      "url": "https://marathi.abplive.com/news/politics/ncp-after-rohit-pawar-another-resignation-former-mla-sunil-bhusara-stepped-down-from-ncp-positions-series-of-blows-sharad-pawar-1446923",
-      "snippet": "मोठी बातमी : रोहित पवारांपाठोपाठ आणखी एक राजीनामा, आता माजी आमदाराने पदं सोडली, पवारांना धक्क्यावर धक्के!",
-      "published_at": "Wed, 2 Dec 2026 17:42:40 +0530",
-      "ingested_at": "2026-12-02T12:14:09+00:00",
-      "ingest_source": "rss:abp_marathi_mr",
+      "id": "ni_news18_india_rrested_over_dowry_torture_10450409_html",
+      "headline": "Noida Teacher Found Dead At Home 7 Days After Wedding, Husband Among 3 Arrested Over Dowry Torture",
+      "outlet": "News18",
+      "outlet_lean": "centre-right",
+      "lean_source": "Third-party media-bias aggregations broadly place Network18/News18 centre-right; recorded as aggregation, not our judgement.",
+      "outlet_type": "tv",
+      "language": "en",
+      "url": "https://www.news18.com/india/noida-teacher-found-dead-at-home-7-days-after-wedding-husband-among-3-arrested-over-dowry-torture-10450409.html",
+      "snippet": "Subsequently, police arrested the deceased woman's husband, mother-in-law and father-in-law.",
+      "published_at": "Wed, 2 Dec 2026 23:31:32 +0530",
+      "ingested_at": "2026-12-02T18:12:05+00:00",
+      "ingest_source": "rss:news18_india",
       "geo": {
         "state": null,
         "district": null
