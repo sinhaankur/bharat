@@ -1,7 +1,7 @@
 {
   "_meta": {
     "purpose": "Aggregated news_items (link + snippet only). moderation=pending until a human approves; auto anchors must be confirmed. See news-timeline-schema.md.",
-    "generated_at": "2026-12-02T00:23:05+00:00",
+    "generated_at": "2026-12-02T06:16:15+00:00",
     "count": 3000,
     "retention": "rolling 90d, max 3000 items",
     "safety": "Link-don't-republish; always attributed; lean is third-party aggregation (lean_source); nothing shown until moderation=approved."
@@ -71984,17 +71984,17 @@
       "moderation": "pending"
     },
     {
-      "id": "ni_news18_india_itting_2_december_liveblog_10448958_html",
-      "headline": "Parliament Delimitation Bill Live: Historic Delimitation Bills Pass Lok Sabha With 2/3rd Majority",
+      "id": "ni_news18_india_s_panchayats_liveblog_ws_l_10448960_html",
+      "headline": "AP Gram Panchayat Election Phase 3 Live: Voting Underway In 3,361 Panchayats, Over 74 Lakh Voters To Cast Ballots",
       "outlet": "News18",
       "outlet_lean": "centre-right",
       "lean_source": "Third-party media-bias aggregations broadly place Network18/News18 centre-right; recorded as aggregation, not our judgement.",
       "outlet_type": "tv",
       "language": "en",
-      "url": "https://www.news18.com/india/delimitation-bill-rajya-sabha-live-updates-constitution-132nd-amendment-bill-parliament-special-sitting-2-december-liveblog-10448958.html",
-      "snippet": "Parliament Delimitation Bill Live: PM Modi said the legislation fulfilled aspirations that had remained pending for 30-40 years and thanked MPs across party lines.",
-      "published_at": "Wed, 2 Dec 2026 05:47:45 +0530",
-      "ingested_at": "2026-12-02T00:23:05+00:00",
+      "url": "https://www.news18.com/india/ap-gram-panchayat-election-phase-3-live-updates-polling-counting-sarpanch-results-panchayats-liveblog-ws-l-10448960.html",
+      "snippet": "AP Gram Panchayat Election Phase 3 Live: The SEC has appealed to voters to participate enthusiastically and exercise their democratic right freely.",
+      "published_at": "Wed, 2 Dec 2026 11:45:51 +0530",
+      "ingested_at": "2026-12-02T06:16:15+00:00",
       "ingest_source": "rss:news18_india",
       "geo": {
         "state": null,
