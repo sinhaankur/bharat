@@ -715,6 +715,39 @@
       "ingest_source": "gen_fiscal_events.py"
     },
     {
+      "id": "fe_gen_1c1ab8dd99",
+      "date": "2026-12-23",
+      "date_precision": "day",
+      "stage": "sanction",
+      "title": "Tharoor’s proposal to allow MPLADS funds to purchase buses for State road transport undertakings gets govt nod",
+      "summary": "Shashi Tharoor put out a post on X with the letter he had sent in October to the Minister of Statistics and Programme Implementation Rao Inderjeet Singh and also shared the favourable response from the Minister earlier this month",
+      "geo": {
+        "state": null,
+        "district": null
+      },
+      "scheme_ref": "MPLADS",
+      "official_ref": null,
+      "ledger_row_ref": null,
+      "amount_cr": null,
+      "figure_gap": true,
+      "chain_id": "sc_gen_3c1667c5f7",
+      "chain_seq": 1,
+      "primary_source": {
+        "type": "news",
+        "title": "The Hindu",
+        "url": "https://www.thehindu.com/news/national/tharoors-proposal-to-allow-mplads-funds-to-purchase-buses-for-state-road-transport-undertakings-gets-govt-nod/article71848515.ece",
+        "source_tier": 4
+      },
+      "corroborating_news": [
+        "ni_the_hindu_national_akings_gets_govt_nod_article71848515_ece"
+      ],
+      "confidence": "reported",
+      "needs_pdf_upgrade": true,
+      "severity": null,
+      "generated": true,
+      "ingest_source": "gen_fiscal_events.py"
+    },
+    {
       "id": "fe_gen_627602c3b7",
       "date": "2026-08-21",
       "date_precision": "day",
