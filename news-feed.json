@@ -1,7 +1,7 @@
 {
   "_meta": {
     "purpose": "Aggregated news_items (link + snippet only). moderation=pending until a human approves; auto anchors must be confirmed. See news-timeline-schema.md.",
-    "generated_at": "2026-12-24T00:16:35+00:00",
+    "generated_at": "2026-12-24T06:11:03+00:00",
     "count": 3000,
     "retention": "rolling 90d, max 3000 items",
     "safety": "Link-don't-republish; always attributed; lean is third-party aggregation (lean_source); nothing shown until moderation=approved."
@@ -69296,6 +69296,30 @@
       "moderation": "pending"
     },
     {
+      "id": "ni_abp_bengali_bn_seizure_refused_to_go_in_wedding_1202967",
+      "headline": "Uttar Pradesh Marriage: বিয়ের মণ্ডপে রসগোল্লা খেতে গিয়ে গলায় আটকে অজ্ঞান বড়, মৃগীর খিঁচুনি ভেবে বিয়ে করতে অস্বীকার কনের!",
+      "outlet": "ABP Ananda (Bengali)",
+      "outlet_lean": "unknown",
+      "lean_source": "No citable bias assessment for the regional edition; left unknown. Bengali-language — critical for West Bengal districts (Birbhum, Kolkata) blindspot detection.",
+      "outlet_type": "regional_daily",
+      "language": "bn",
+      "url": "https://bengali.abplive.com/news/at-wedding-groom-choked-on-a-rasgolla-lost-consciousness-the-bride-mistaking-it-for-an-epileptic-seizure-refused-to-go-in-wedding-1202967",
+      "snippet": "বিয়ের মণ্ডপে রসগোল্লা খেতে গিয়ে গলায় আটকে অজ্ঞান বড়, মৃগীর খিঁচুনি ভেবে বিয়ে করতে অস্বীকার কনের!",
+      "published_at": "Wed, 23 Dec 2026 23:39:01 +0530",
+      "ingested_at": "2026-12-24T06:11:03+00:00",
+      "ingest_source": "rss:abp_bengali_bn",
+      "geo": {
+        "state": "Uttar Pradesh",
+        "district": null
+      },
+      "scheme_ref": null,
+      "official_ref": null,
+      "fiscal_event_ids": [],
+      "anchor_confidence": "auto_suggested",
+      "paywalled": false,
+      "moderation": "pending"
+    },
+    {
       "id": "ni_ndtv_khabar_hi_er_arrested_12506003_publisher_newsstand",
       "headline": "मदरसे की 12 साल की छात्रा से रेप का आरोप, केयरटेकर गिरफ्तार... कोर्ट ने 4 दिन की पुलिस रिमांड पर भेजा",
       "outlet": "NDTV Khabar",
@@ -69608,6 +69632,30 @@
       "moderation": "pending"
     },
     {
+      "id": "ni_abp_bengali_bn_of_gold_found_in_his_bank_locker_1202966",
+      "headline": "KMC News: গ্রেফতার হওয়া  KMC- র জল বিভাগের DG- র ব্যাঙ্কের লকারে কোটি টাকার সোনা, মেয়ের নামে ৮৯ লক্ষ টাকার FD",
+      "outlet": "ABP Ananda (Bengali)",
+      "outlet_lean": "unknown",
+      "lean_source": "No citable bias assessment for the regional edition; left unknown. Bengali-language — critical for West Bengal districts (Birbhum, Kolkata) blindspot detection.",
+      "outlet_type": "regional_daily",
+      "language": "bn",
+      "url": "https://bengali.abplive.com/district/kolkata-news-kmc-water-department-dg-rehan-sanyal-arrested-before-huge-amount-of-gold-found-in-his-bank-locker-1202966",
+      "snippet": "গ্রেফতার হওয়া KMC- র জল বিভাগের DG- র ব্যাঙ্কের লকারে কোটি টাকার সোনা, মেয়ের নামে ৮৯ লক্ষ টাকার FD",
+      "published_at": "Wed, 23 Dec 2026 23:20:52 +0530",
+      "ingested_at": "2026-12-24T06:11:03+00:00",
+      "ingest_source": "rss:abp_bengali_bn",
+      "geo": {
+        "state": null,
+        "district": null
+      },
+      "scheme_ref": null,
+      "official_ref": null,
+      "fiscal_event_ids": [],
+      "anchor_confidence": "unanchored",
+      "paywalled": false,
+      "moderation": "pending"
+    },
+    {
       "id": "ni_abp_marathi_mr_oint_in_rajya_sabha_marathi_news_1448891",
       "headline": "Rohit Pawar : पार्थ पवारांनी अजितदादांच्या विमान अपघाताचा मुद्दा राज्यसभेत मांडला, रोहित पवार म्हणाले दादा आपल्यातून जाण्यास जबाबदार असणाऱ्यांचे चेहरे जगासमोर आणलेच पाहिजेत",
       "outlet": "ABP Majha (Marathi)",
@@ -69776,6 +69824,30 @@
       "moderation": "pending"
     },
     {
+      "id": "ni_abp_bengali_bn_han_s_tribal_belt_joined_the_cjp_1202964",
+      "headline": "CJP News : ফের খবরের শিরোনামে, বহু পঞ্চায়েত প্রধান যোগ দিলেন ককরোচ জনতা পার্টিতে",
+      "outlet": "ABP Ananda (Bengali)",
+      "outlet_lean": "unknown",
+      "lean_source": "No citable bias assessment for the regional edition; left unknown. Bengali-language — critical for West Bengal districts (Birbhum, Kolkata) blindspot detection.",
+      "outlet_type": "regional_daily",
+      "language": "bn",
+      "url": "https://bengali.abplive.com/news/cockroach-janta-party-news-thirty-nine-newly-elected-sarpanches-from-rajasthan-s-tribal-belt-joined-the-cjp-1202964",
+      "snippet": "ফের খবরের শিরোনামে, বহু পঞ্চায়েত প্রধান যোগ দিলেন ককরোচ জনতা পার্টিতে",
+      "published_at": "Wed, 23 Dec 2026 23:11:43 +0530",
+      "ingested_at": "2026-12-24T06:11:03+00:00",
+      "ingest_source": "rss:abp_bengali_bn",
+      "geo": {
+        "state": null,
+        "district": null
+      },
+      "scheme_ref": null,
+      "official_ref": null,
+      "fiscal_event_ids": [],
+      "anchor_confidence": "unanchored",
+      "paywalled": false,
+      "moderation": "pending"
+    },
+    {
       "id": "ni_ndtv_khabar_hi_ndia_indigo_12505893_publisher_newsstand",
       "headline": "दिल्ली में घने कोहरे ने बिगाड़ा शेड्यूल! IGI एयरपोर्ट पर कई उड़ानें रद्द, एयरलाइंस ने जारी की एडवाइजरी",
       "outlet": "NDTV Khabar",
@@ -69839,6 +69911,30 @@
       "geo": {
         "state": "Punjab",
         "district": null
+      },
+      "scheme_ref": null,
+      "official_ref": null,
+      "fiscal_event_ids": [],
+      "anchor_confidence": "auto_suggested",
+      "paywalled": false,
+      "moderation": "pending"
+    },
+    {
+      "id": "ni_abp_telugu_te_2_cites_2000_cr_annual_delay_loss_266357",
+      "headline": "Hyderabad Metro Phase 2 కు అనుమతులు ఇవ్వండి, ఏడాదికి రూ. 2 వేల కోట్ల అదనపు భారం: రేవంత్ రెడ్డి",
+      "outlet": "ABP Desam (Telugu)",
+      "outlet_lean": "unknown",
+      "lean_source": "No citable bias assessment for the regional edition; left unknown. Telugu-language — for Andhra Pradesh / Telangana districts.",
+      "outlet_type": "regional_daily",
+      "language": "te",
+      "url": "https://telugu.abplive.com/telangana/hyderabad/revanth-reddy-urges-manohar-lal-khattar-to-approve-hyderabad-metro-phase-2-cites-2000-cr-annual-delay-loss-266357",
+      "snippet": "Hyderabad మెట్రో ఫేజ్ 2కు అనుమతులు ఇవ్వండి, ఏడాదికి రూ. 2 వేల కోట్ల అదనపు భారం: రేవంత్ రెడ్డి",
+      "published_at": "Wed, 23 Dec 2026 23:09:07 +0530",
+      "ingested_at": "2026-12-24T06:11:03+00:00",
+      "ingest_source": "rss:abp_telugu_te",
+      "geo": {
+        "state": "Andhra Pradesh",
+        "district": "Hyderabad"
       },
       "scheme_ref": null,
       "official_ref": null,
@@ -70052,6 +70148,30 @@
       "published_at": "Wed, 23 Dec 2026 22:53:55 +0530",
       "ingested_at": "2026-12-23T18:07:31+00:00",
       "ingest_source": "rss:the_hindu_national",
+      "geo": {
+        "state": null,
+        "district": null
+      },
+      "scheme_ref": null,
+      "official_ref": null,
+      "fiscal_event_ids": [],
+      "anchor_confidence": "unanchored",
+      "paywalled": false,
+      "moderation": "pending"
+    },
+    {
+      "id": "ni_abp_telugu_te_llu_arjun_shared_video_goes_viral_266355",
+      "headline": "Allu Ayaan Ayyappa Deeksha: అయ్య‌ప్ప దీక్ష‌లో అల్లు అయాన్.. బ‌న్ని షేర్ చేసిన వీడియో వైర‌ల్",
+      "outlet": "ABP Desam (Telugu)",
+      "outlet_lean": "unknown",
+      "lean_source": "No citable bias assessment for the regional edition; left unknown. Telugu-language — for Andhra Pradesh / Telangana districts.",
+      "outlet_type": "regional_daily",
+      "language": "te",
+      "url": "https://telugu.abplive.com/entertainment/cinema/allu-ayaan-ayyappa-deeksha-allu-arjun-shared-video-goes-viral-266355",
+      "snippet": "అయ్య‌ప్ప దీక్ష‌లో అల్లు అయాన్.. బ‌న్ని షేర్ చేసిన వీడియో వైర‌ల్",
+      "published_at": "Wed, 23 Dec 2026 22:52:48 +0530",
+      "ingested_at": "2026-12-24T06:11:03+00:00",
+      "ingest_source": "rss:abp_telugu_te",
       "geo": {
         "state": null,
         "district": null
@@ -70664,6 +70784,30 @@
       "moderation": "pending"
     },
     {
+      "id": "ni_abp_bengali_bn_r_2026_astrology_kalker_rashifal_1202961",
+      "headline": "Thursday Horoscope : কয়েক ঘণ্টা পরই ভাগ্যের ভোল বদলাচ্ছে এই রাশিগুলিতে, অর্থ-ব্যবস্থায় বড় পরিবর্তন",
+      "outlet": "ABP Ananda (Bengali)",
+      "outlet_lean": "unknown",
+      "lean_source": "No citable bias assessment for the regional edition; left unknown. Bengali-language — critical for West Bengal districts (Birbhum, Kolkata) blindspot detection.",
+      "outlet_type": "regional_daily",
+      "language": "bn",
+      "url": "https://bengali.abplive.com/photo-gallery/astro/thursday-horoscope-know-luck-of-all-12-zodiac-signs-in-24-december-2026-astrology-kalker-rashifal-1202961",
+      "snippet": "কয়েক ঘণ্টা পরই ভাগ্যের ভোল বদলাচ্ছে এই রাশিগুলিতে, অর্থ-ব্যবস্থায় বড় পরিবর্তন",
+      "published_at": "Wed, 23 Dec 2026 22:24:59 +0530",
+      "ingested_at": "2026-12-24T06:11:03+00:00",
+      "ingest_source": "rss:abp_bengali_bn",
+      "geo": {
+        "state": null,
+        "district": null
+      },
+      "scheme_ref": null,
+      "official_ref": null,
+      "fiscal_event_ids": [],
+      "anchor_confidence": "unanchored",
+      "paywalled": false,
+      "moderation": "pending"
+    },
+    {
       "id": "ni_the_hindu_national_protest_enters_day_9_article71849902_ece",
       "headline": "Karnataka Chief Minister D.K. Shivakumar to meet Anganwadi workers as protest enters Day 9",
       "outlet": "The Hindu",
@@ -70895,6 +71039,30 @@
       "geo": {
         "state": "Punjab",
         "district": null
+      },
+      "scheme_ref": null,
+      "official_ref": null,
+      "fiscal_event_ids": [],
+      "anchor_confidence": "auto_suggested",
+      "paywalled": false,
+      "moderation": "pending"
+    },
+    {
+      "id": "ni_abp_bengali_bn_and_little_liza_died_on_the_spot_1202957",
+      "headline": "Nadia Accident: প্রথমদিন উঠেছিল এই পুলকারে, স্কুলে যাওয়ার পথেই মর্মান্তিক দুর্ঘটনা, ঘটনাস্থলেই মৃত্যু ছোট্ট লিজার",
+      "outlet": "ABP Ananda (Bengali)",
+      "outlet_lean": "unknown",
+      "lean_source": "No citable bias assessment for the regional edition; left unknown. Bengali-language — critical for West Bengal districts (Birbhum, Kolkata) blindspot detection.",
+      "outlet_type": "regional_daily",
+      "language": "bn",
+      "url": "https://bengali.abplive.com/district/it-was-her-first-day-in-this-school-van-a-tragic-accident-occurred-on-the-way-to-school-and-little-liza-died-on-the-spot-1202957",
+      "snippet": "প্রথমদিন উঠেছিল এই পুলকারে, স্কুলে যাওয়ার পথেই মর্মান্তিক দুর্ঘটনা, ঘটনাস্থলেই মৃত্যু ছোট্ট লিজার",
+      "published_at": "Wed, 23 Dec 2026 22:16:41 +0530",
+      "ingested_at": "2026-12-24T06:11:03+00:00",
+      "ingest_source": "rss:abp_bengali_bn",
+      "geo": {
+        "state": "West Bengal",
+        "district": "Nadia"
       },
       "scheme_ref": null,
       "official_ref": null,
@@ -71144,6 +71312,30 @@
       "moderation": "pending"
     },
     {
+      "id": "ni_abp_bengali_bn_st_kerala_in_vijay_hazare_trophy_1202955",
+      "headline": "Bengal Cricket: বিজয় হাজারে ট্রফিতে বদলে যাচ্ছে বাংলার অধিনায়ক! দায়িত্বে হয়তো পোড়েল, খেলতে পারেন মুকেশ",
+      "outlet": "ABP Ananda (Bengali)",
+      "outlet_lean": "unknown",
+      "lean_source": "No citable bias assessment for the regional edition; left unknown. Bengali-language — critical for West Bengal districts (Birbhum, Kolkata) blindspot detection.",
+      "outlet_type": "regional_daily",
+      "language": "bn",
+      "url": "https://bengali.abplive.com/sports/cricket/abishek-porel-might-replace-mohammed-shami-as-bengal-cricket-team-captain-in-match-against-kerala-in-vijay-hazare-trophy-1202955",
+      "snippet": "বিজয় হাজারে ট্রফিতে বদলে যাচ্ছে বাংলার অধিনায়ক! দায়িত্বে হয়তো পোড়েল, খেলতে পারেন মুকেশ",
+      "published_at": "Wed, 23 Dec 2026 22:00:39 +0530",
+      "ingested_at": "2026-12-24T06:11:03+00:00",
+      "ingest_source": "rss:abp_bengali_bn",
+      "geo": {
+        "state": null,
+        "district": null
+      },
+      "scheme_ref": null,
+      "official_ref": null,
+      "fiscal_event_ids": [],
+      "anchor_confidence": "unanchored",
+      "paywalled": false,
+      "moderation": "pending"
+    },
+    {
       "id": "ni_ndtv_india_en_uding_china_12505624_publisher_newsstand",
       "headline": "India Eases Rules For Investors From Nations Sharing Border, Including China",
       "outlet": "NDTV",
@@ -71284,6 +71476,30 @@
       "official_ref": null,
       "fiscal_event_ids": [],
       "anchor_confidence": "unanchored",
+      "paywalled": false,
+      "moderation": "pending"
+    },
+    {
+      "id": "ni_the_hindu_business_150_flights_delayed_article71849497_ece",
+      "headline": "Dense fog disrupts flight operations at Delhi airport; over 150 flights delayed",
+      "outlet": "The Hindu · BusinessLine",
+      "outlet_lean": "centre",
+      "lean_source": "Business daily of The Hindu group; economics coverage treated around centre by third-party aggregations. Marked aggregation.",
+      "outlet_type": "national",
+      "language": "en",
+      "url": "https://www.thehindubusinessline.com/economy/logistics/dense-fog-disrupts-flight-operations-at-delhi-airport-over-150-flights-delayed/article71849497.ece",
+      "snippet": "More than 20 flights cancelled as visibility drops to 50 metres at Palam",
+      "published_at": "Wed, 23 Dec 2026 21:52:48 +0530",
+      "ingested_at": "2026-12-24T06:11:03+00:00",
+      "ingest_source": "rss:the_hindu_business",
+      "geo": {
+        "state": "Delhi",
+        "district": "Delhi"
+      },
+      "scheme_ref": null,
+      "official_ref": null,
+      "fiscal_event_ids": [],
+      "anchor_confidence": "auto_suggested",
       "paywalled": false,
       "moderation": "pending"
     },
@@ -71468,6 +71684,30 @@
       "published_at": "Wed, 23 Dec 2026 21:46:21 +0530",
       "ingested_at": "2026-12-23T18:07:31+00:00",
       "ingest_source": "rss:the_hindu_national",
+      "geo": {
+        "state": null,
+        "district": null
+      },
+      "scheme_ref": null,
+      "official_ref": null,
+      "fiscal_event_ids": [],
+      "anchor_confidence": "unanchored",
+      "paywalled": false,
+      "moderation": "pending"
+    },
+    {
+      "id": "ni_abp_bengali_bn_026_horoscope_thursday_astrology_1202956",
+      "headline": "Kalker Rashifal : কাল এই রাশি মূল্যবান কিছু পেতে পারেন, যার জন্য দীর্ঘদিন ধরে অপেক্ষা করছিলেন ; সম্মান ও সহযোগিতা পাবেন",
+      "outlet": "ABP Ananda (Bengali)",
+      "outlet_lean": "unknown",
+      "lean_source": "No citable bias assessment for the regional edition; left unknown. Bengali-language — critical for West Bengal districts (Birbhum, Kolkata) blindspot detection.",
+      "outlet_type": "regional_daily",
+      "language": "bn",
+      "url": "https://bengali.abplive.com/astro/kalker-rashifal-know-luck-of-dhanu-makar-kumbha-meen-rashi-in-24-december-2026-horoscope-thursday-astrology-1202956",
+      "snippet": "কাল এই রাশি মূল্যবান কিছু পেতে পারেন, যার জন্য দীর্ঘদিন ধরে অপেক্ষা করছিলেন ; সম্মান ও সহযোগিতা পাবেন",
+      "published_at": "Wed, 23 Dec 2026 21:45:11 +0530",
+      "ingested_at": "2026-12-24T06:11:03+00:00",
+      "ingest_source": "rss:abp_bengali_bn",
       "geo": {
         "state": null,
         "district": null
@@ -71672,6 +71912,30 @@
       "moderation": "pending"
     },
     {
+      "id": "ni_the_hindu_business_umption_flat_in_2027_article71849460_ece",
+      "headline": "Squeezed farm profits will likely keep fertilizer consumption flat in 2027",
+      "outlet": "The Hindu · BusinessLine",
+      "outlet_lean": "centre",
+      "lean_source": "Business daily of The Hindu group; economics coverage treated around centre by third-party aggregations. Marked aggregation.",
+      "outlet_type": "national",
+      "language": "en",
+      "url": "https://www.thehindubusinessline.com/economy/agri-business/squeezed-farm-profits-will-likely-keep-fertilizer-consumption-flat-in-2027/article71849460.ece",
+      "snippet": "Nitrogen prices poised to stabilise, while phosphate rates will ease gradually and potash offtake will be subdued",
+      "published_at": "Wed, 23 Dec 2026 21:36:02 +0530",
+      "ingested_at": "2026-12-24T06:11:03+00:00",
+      "ingest_source": "rss:the_hindu_business",
+      "geo": {
+        "state": null,
+        "district": null
+      },
+      "scheme_ref": null,
+      "official_ref": null,
+      "fiscal_event_ids": [],
+      "anchor_confidence": "unanchored",
+      "paywalled": false,
+      "moderation": "pending"
+    },
+    {
       "id": "ni_the_hindu_national_s_on_political_debut_article71849649_ece",
       "headline": "Modi hugs cricketer Shami at Hapur rally; pacer deflects queries on political debut",
       "outlet": "The Hindu",
@@ -71740,270 +72004,6 @@
       "official_ref": null,
       "fiscal_event_ids": [],
       "anchor_confidence": "auto_suggested",
-      "paywalled": false,
-      "moderation": "pending"
-    },
-    {
-      "id": "ni_livemint_news_al_manufacturing_hub_11798039719263_html",
-      "headline": "From EU to US: How India is using trade deals with West to counter China and emerge as global manufacturing hub",
-      "outlet": "Mint",
-      "outlet_lean": "centre",
-      "lean_source": "Business daily; third-party aggregations place it around centre / centre-right on economics. Recorded as aggregation.",
-      "outlet_type": "national",
-      "language": "en",
-      "url": "https://www.livemint.com/news/world/from-eu-to-us-how-india-is-using-trade-deals-with-west-to-counter-china-and-emerge-as-global-manufacturing-hub-11798039719263.html",
-      "snippet": "India is deepening trade ties with the US, EU, Canada and other Western economies to attract investment, secure technology, reduce dependence on China and strengthen its ambition to become a global manufacturing hub amid shifting trade dynamics.",
-      "published_at": "Wed, 23 Dec 2026 21:33:29 +0530",
-      "ingested_at": "2026-12-23T18:07:31+00:00",
-      "ingest_source": "rss:livemint_news",
-      "geo": {
-        "state": null,
-        "district": null
-      },
-      "scheme_ref": null,
-      "official_ref": null,
-      "fiscal_event_ids": [],
-      "anchor_confidence": "unanchored",
-      "paywalled": false,
-      "moderation": "pending"
-    },
-    {
-      "id": "ni_abp_tamil_ta_of_hormuz_iran_oil_ships_attacked_282604",
-      "headline": "மத்தியக்கிழக்கில் 6 எண்ணெய்க்கப்பல்கள் மீது தாக்குதல்! - பாதிக்கும் பன்னாட்டு வர்த்தகம்: இதுக்கு ஒரு END-யே இல்லையா சார்?",
-      "outlet": "ABP Nadu (Tamil)",
-      "outlet_lean": "unknown",
-      "lean_source": "No citable bias assessment for the regional edition; left unknown. Tamil-language — for Tamil Nadu district coverage.",
-      "outlet_type": "regional_daily",
-      "language": "ta",
-      "url": "https://tamil.abplive.com/news/world/strait-of-hormuz-iran-oil-ships-attacked-282604",
-      "snippet": "மத்தியக்கிழக்கில் 6 எண்ணெய்க்கப்பல்கள் மீது தாக்குதல்! - பாதிக்கும் பன்னாட்டு வர்த்தகம்: இதுக்கு ஒரு END-யே இல்லையா சார்?",
-      "published_at": "Wed, 23 Dec 2026 21:33:23 +0530",
-      "ingested_at": "2026-12-23T18:07:31+00:00",
-      "ingest_source": "rss:abp_tamil_ta",
-      "geo": {
-        "state": null,
-        "district": null
-      },
-      "scheme_ref": null,
-      "official_ref": null,
-      "fiscal_event_ids": [],
-      "anchor_confidence": "unanchored",
-      "paywalled": false,
-      "moderation": "pending"
-    },
-    {
-      "id": "ni_the_hindu_business_le_of_imported_sugar_article71849608_ece",
-      "headline": "India notifies separate monthly quota norms for domestic sale of imported sugar",
-      "outlet": "The Hindu · BusinessLine",
-      "outlet_lean": "centre",
-      "lean_source": "Business daily of The Hindu group; economics coverage treated around centre by third-party aggregations. Marked aggregation.",
-      "outlet_type": "national",
-      "language": "en",
-      "url": "https://www.thehindubusinessline.com/economy/agri-business/india-notifies-separate-monthly-quota-norms-for-domestic-sale-of-imported-sugar/article71849608.ece",
-      "snippet": "The move addresses a key demand from the industry, which had sought clarity on domestic sales norms before committing to large-scale raw sugar imports",
-      "published_at": "Wed, 23 Dec 2026 21:32:10 +0530",
-      "ingested_at": "2026-12-23T18:07:31+00:00",
-      "ingest_source": "rss:the_hindu_business",
-      "geo": {
-        "state": null,
-        "district": null
-      },
-      "scheme_ref": null,
-      "official_ref": null,
-      "fiscal_event_ids": [],
-      "anchor_confidence": "unanchored",
-      "paywalled": false,
-      "moderation": "pending"
-    },
-    {
-      "id": "ni_ndtv_india_en_ad_of_polls_12505516_publisher_newsstand",
-      "headline": "2 Manipur MLAs, Including Beauty Pageant Finalist, Join BJP Ahead Of Polls",
-      "outlet": "NDTV",
-      "outlet_lean": "centre-left",
-      "lean_source": "Third-party India media-bias aggregations broadly place NDTV's English edition centre-left; recorded as aggregation, not our judgement.",
-      "outlet_type": "tv",
-      "language": "en",
-      "url": "https://www.ndtv.com/india-news/2-manipur-mlas-including-beauty-pageant-finalist-join-bjp-ahead-of-polls-12505516#publisher=newsstand",
-      "snippet": "Besides Sapam and Hassan, those who joined the BJP are 4th runner-up Miss Universe India 2025 Sarangthem Nirupama, Colonel Shanti Kumar (retired).",
-      "published_at": "Wed, 23 Dec 2026 21:32:08 +0530",
-      "ingested_at": "2026-12-23T18:07:31+00:00",
-      "ingest_source": "rss:ndtv_india_en",
-      "geo": {
-        "state": "Karnataka",
-        "district": "Hassan"
-      },
-      "scheme_ref": null,
-      "official_ref": null,
-      "fiscal_event_ids": [],
-      "anchor_confidence": "auto_suggested",
-      "paywalled": false,
-      "moderation": "pending"
-    },
-    {
-      "id": "ni_abp_tamil_ta_legendry_actor_director_producer_282605",
-      "headline": "Clint Eastwood: கவ்பாய்களின் காட்ஃபாதர்.. ஆஸ்கர் நாயகன்.. 94 வயதிலும் இயக்கம்! கிளின்ட் ஈஸ்ட்வுட் எனும் சினிமா காதலன்!",
-      "outlet": "ABP Nadu (Tamil)",
-      "outlet_lean": "unknown",
-      "lean_source": "No citable bias assessment for the regional edition; left unknown. Tamil-language — for Tamil Nadu district coverage.",
-      "outlet_type": "regional_daily",
-      "language": "ta",
-      "url": "https://tamil.abplive.com/entertainment/clint-eastwood-passed-away-96-age-hollywood-legendry-actor-director-producer-282605",
-      "snippet": "Clint Eastwood: கவ்பாய்களின் காட்ஃபாதர்.. ஆஸ்கர் நாயகன்.. 94 வயதிலும் இயக்கம்! கிளின்ட் ஈஸ்ட்வுட் எனும் சினிமா காதலன்!",
-      "published_at": "Wed, 23 Dec 2026 21:31:56 +0530",
-      "ingested_at": "2026-12-23T18:07:31+00:00",
-      "ingest_source": "rss:abp_tamil_ta",
-      "geo": {
-        "state": null,
-        "district": null
-      },
-      "scheme_ref": null,
-      "official_ref": null,
-      "fiscal_event_ids": [],
-      "anchor_confidence": "unanchored",
-      "paywalled": false,
-      "moderation": "pending"
-    },
-    {
-      "id": "ni_ndtv_india_en_ds_approved_12505510_publisher_newsstand",
-      "headline": "\"Rare Success\": Shashi Tharoor's Proposal To Buy Buses With MP Funds Approved",
-      "outlet": "NDTV",
-      "outlet_lean": "centre-left",
-      "lean_source": "Third-party India media-bias aggregations broadly place NDTV's English edition centre-left; recorded as aggregation, not our judgement.",
-      "outlet_type": "tv",
-      "language": "en",
-      "url": "https://www.ndtv.com/india-news/rare-success-shashi-tharoors-proposal-to-buy-buses-with-mp-funds-approved-12505510#publisher=newsstand",
-      "snippet": "Congress MP Shashi Tharoor's proposal to use MP funds to buy buses for state road transports, has been accepted by the Central government -- a situation he described as a \"rare success for an Opposition MP\".",
-      "published_at": "Wed, 23 Dec 2026 21:30:22 +0530",
-      "ingested_at": "2026-12-23T18:07:31+00:00",
-      "ingest_source": "rss:ndtv_india_en",
-      "geo": {
-        "state": null,
-        "district": null
-      },
-      "scheme_ref": null,
-      "official_ref": null,
-      "fiscal_event_ids": [],
-      "anchor_confidence": "unanchored",
-      "paywalled": false,
-      "moderation": "pending"
-    },
-    {
-      "id": "ni_livemint_news_stay_limit_explained_11798035374867_html",
-      "headline": "Canadians can enter US without visa: How to apply for Form PPTC-153- Passport rules, stay limit explained",
-      "outlet": "Mint",
-      "outlet_lean": "centre",
-      "lean_source": "Business daily; third-party aggregations place it around centre / centre-right on economics. Recorded as aggregation.",
-      "outlet_type": "national",
-      "language": "en",
-      "url": "https://www.livemint.com/news/world/canadians-can-enter-us-without-visa-how-to-apply-for-form-pptc-153-passport-rules-stay-limit-explained-11798035374867.html",
-      "snippet": "Canadian citizens can visit the US without a visa for temporary stays. Here's how to apply for a passport using Form PPTC-153 and the entry rules to know.",
-      "published_at": "Wed, 23 Dec 2026 21:30:11 +0530",
-      "ingested_at": "2026-12-23T18:07:31+00:00",
-      "ingest_source": "rss:livemint_news",
-      "geo": {
-        "state": null,
-        "district": null
-      },
-      "scheme_ref": null,
-      "official_ref": null,
-      "fiscal_event_ids": [],
-      "anchor_confidence": "unanchored",
-      "paywalled": false,
-      "moderation": "pending"
-    },
-    {
-      "id": "ni_the_hindu_national_aders_meet_president_article71850027_ece",
-      "headline": "BJP women leaders meet President",
-      "outlet": "The Hindu",
-      "outlet_lean": "centre-left",
-      "lean_source": "Multiple published India media-bias assessments classify The Hindu as centre-left; recorded as third-party aggregation, not our judgement.",
-      "outlet_type": "national",
-      "language": "en",
-      "url": "https://www.thehindu.com/news/national/telangana/bjp-women-leaders-meet-president/article71850027.ece",
-      "snippet": "",
-      "published_at": "Wed, 23 Dec 2026 21:28:32 +0530",
-      "ingested_at": "2026-12-23T18:07:31+00:00",
-      "ingest_source": "rss:the_hindu_national",
-      "geo": {
-        "state": null,
-        "district": null
-      },
-      "scheme_ref": null,
-      "official_ref": null,
-      "fiscal_event_ids": [],
-      "anchor_confidence": "unanchored",
-      "paywalled": false,
-      "moderation": "pending"
-    },
-    {
-      "id": "ni_the_hindu_national_letions_in_telangana_article71849602_ece",
-      "headline": "CURE civic polls to test impact of SIR deletions in Telangana",
-      "outlet": "The Hindu",
-      "outlet_lean": "centre-left",
-      "lean_source": "Multiple published India media-bias assessments classify The Hindu as centre-left; recorded as third-party aggregation, not our judgement.",
-      "outlet_type": "national",
-      "language": "en",
-      "url": "https://www.thehindu.com/news/cities/Hyderabad/cure-civic-polls-to-test-impact-of-sir-deletions-in-telangana/article71849602.ece",
-      "snippet": "",
-      "published_at": "Wed, 23 Dec 2026 21:27:16 +0530",
-      "ingested_at": "2026-12-23T18:07:31+00:00",
-      "ingest_source": "rss:the_hindu_national",
-      "geo": {
-        "state": null,
-        "district": null
-      },
-      "scheme_ref": null,
-      "official_ref": null,
-      "fiscal_event_ids": [],
-      "anchor_confidence": "unanchored",
-      "paywalled": false,
-      "moderation": "pending"
-    },
-    {
-      "id": "ni_the_hindu_national_ug_seizures_in_kochi_article71848807_ece",
-      "headline": "Three held in separate drug seizures in Kochi",
-      "outlet": "The Hindu",
-      "outlet_lean": "centre-left",
-      "lean_source": "Multiple published India media-bias assessments classify The Hindu as centre-left; recorded as third-party aggregation, not our judgement.",
-      "outlet_type": "national",
-      "language": "en",
-      "url": "https://www.thehindu.com/news/national/kerala/three-held-in-separate-drug-seizures-in-kochi/article71848807.ece",
-      "snippet": "One of the raids was conducted under ‘Operation Toofan’, while the other was part of the Christmas-New Year special drive",
-      "published_at": "Wed, 23 Dec 2026 21:26:42 +0530",
-      "ingested_at": "2026-12-23T18:07:31+00:00",
-      "ingest_source": "rss:the_hindu_national",
-      "geo": {
-        "state": null,
-        "district": null
-      },
-      "scheme_ref": null,
-      "official_ref": null,
-      "fiscal_event_ids": [],
-      "anchor_confidence": "unanchored",
-      "paywalled": false,
-      "moderation": "pending"
-    },
-    {
-      "id": "ni_the_hindu_national_tes_december_23_2026_article71847610_ece",
-      "headline": "Parliament Winter Session Day 3 HIGHLIGHTS: Anti-Doping Bill passed in Rajya Sabha",
-      "outlet": "The Hindu",
-      "outlet_lean": "centre-left",
-      "lean_source": "Multiple published India media-bias assessments classify The Hindu as centre-left; recorded as third-party aggregation, not our judgement.",
-      "outlet_type": "national",
-      "language": "en",
-      "url": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-december-23-2026/article71847610.ece",
-      "snippet": "The Lok Sabha will continue discussions on the GST Bill on Thursday (December 24, 2026)",
-      "published_at": "Wed, 23 Dec 2026 21:24:38 +0530",
-      "ingested_at": "2026-12-23T18:07:31+00:00",
-      "ingest_source": "rss:the_hindu_national",
-      "geo": {
-        "state": null,
-        "district": null
-      },
-      "scheme_ref": null,
-      "official_ref": null,
-      "fiscal_event_ids": [],
-      "anchor_confidence": "unanchored",
       "paywalled": false,
       "moderation": "pending"
     }
