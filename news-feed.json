@@ -1,7 +1,7 @@
 {
   "_meta": {
     "purpose": "Aggregated news_items (link + snippet only). moderation=pending until a human approves; auto anchors must be confirmed. See news-timeline-schema.md.",
-    "generated_at": "2026-12-31T00:16:39+00:00",
+    "generated_at": "2026-12-31T06:11:10+00:00",
     "count": 3000,
     "retention": "rolling 90d, max 3000 items",
     "safety": "Link-don't-republish; always attributed; lean is third-party aggregation (lean_source); nothing shown until moderation=approved."
@@ -18044,6 +18044,30 @@
       "published_at": "Wed, 30 Dec 2026 20:02:39 +0530",
       "ingested_at": "2026-12-30T18:07:26+00:00",
       "ingest_source": "rss:ndtv_india_en",
+      "geo": {
+        "state": null,
+        "district": null
+      },
+      "scheme_ref": null,
+      "official_ref": null,
+      "fiscal_event_ids": [],
+      "anchor_confidence": "unanchored",
+      "paywalled": false,
+      "moderation": "pending"
+    },
+    {
+      "id": "ni_the_hindu_business_to_comply_with_eudr_article71873213_ece",
+      "headline": "Coffee Board steps up support for small exporters, growers to comply with EUDR",
+      "outlet": "The Hindu · BusinessLine",
+      "outlet_lean": "centre",
+      "lean_source": "Business daily of The Hindu group; economics coverage treated around centre by third-party aggregations. Marked aggregation.",
+      "outlet_type": "national",
+      "language": "en",
+      "url": "https://www.thehindubusinessline.com/economy/agri-business/coffee-board-steps-up-support-for-small-exporters-growers-to-comply-with-eudr/article71873213.ece",
+      "snippet": "In addition to its India Coffee App platform, the Board plans to empanel two more service provider platforms for digital coffee traceability",
+      "published_at": "Wed, 30 Dec 2026 20:00:35 +0530",
+      "ingested_at": "2026-12-31T06:11:10+00:00",
+      "ingest_source": "rss:the_hindu_business",
       "geo": {
         "state": null,
         "district": null
@@ -71975,30 +71999,6 @@
       "geo": {
         "state": "Delhi",
         "district": "Delhi"
-      },
-      "scheme_ref": null,
-      "official_ref": null,
-      "fiscal_event_ids": [],
-      "anchor_confidence": "auto_suggested",
-      "paywalled": false,
-      "moderation": "pending"
-    },
-    {
-      "id": "ni_ndtv_khabar_hi_ikey_sharma_12527969_publisher_newsstand",
-      "headline": "ब‍िहार में 43 IPS का तबादला, कार्तिकेय शर्मा की जगह अब कान्तेश कुमार मिश्रा पटना SSP, देखें सूची",
-      "outlet": "NDTV Khabar",
-      "outlet_lean": "unknown",
-      "lean_source": "No single citable bias assessment applied to the Hindi edition; left unknown. Hindi-language coverage — powers cross-language blindspot detection.",
-      "outlet_type": "tv",
-      "language": "hi",
-      "url": "https://ndtv.in/career/bihar-ips-transfer-list-patna-new-ssp-kantesh-mishra-kartikey-sharma-12527969#publisher=newsstand",
-      "snippet": "बिहार सरकार ने बड़ा प्रशासनिक फेरबदल करते हुए पटना एसएसपी कार्तिकेय शर्मा सहित 43 आईपीएस अधिकारियों का तबादला कर दिया है. अब कान्तेश कुमार मिश्रा पटना के नए एसएसपी की जिम्मेदारी संभालेंगे. पढ़िए गृह विभाग द्वारा जारी की गई पूरी…",
-      "published_at": "Tue, 29 Dec 2026 23:50:28 +0530",
-      "ingested_at": "2026-12-30T00:17:14+00:00",
-      "ingest_source": "rss:ndtv_khabar_hi",
-      "geo": {
-        "state": "Bihar",
-        "district": "Patna"
       },
       "scheme_ref": null,
       "official_ref": null,
